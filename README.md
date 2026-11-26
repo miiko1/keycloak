@@ -18,6 +18,7 @@ This repository contains deployment configuration only; it does not build a cust
 - [Troubleshooting](#troubleshooting)
 - [Contributing](#contributing)
 - [Support](#support)
+- [References](#references)
 - [License](#license)
 
 ## Architecture
@@ -228,6 +229,27 @@ Before submitting a change:
 Use [Gitea Issues](https://gitea.miikonet.net/miikonet/keycloak/issues) to report deployment or documentation problems and propose improvements. Do not attach secrets or unredacted production data.
 
 For product behavior, consult the [Keycloak documentation](https://www.keycloak.org/documentation). Security issues in Keycloak itself should follow the upstream project's security-reporting process rather than a public issue in this deployment repository.
+
+## References
+
+### Project practices
+
+- [Documentation best practices for GitHub and Gitea](https://github.com/miiko1/Documentation-best-practices-for-GitHub-and-Gitea)
+- [Docker Compose best practices](https://github.com/miiko1/docker-compose-best-practices)
+
+### Keycloak
+
+- [Keycloak documentation](https://www.keycloak.org/documentation)
+- [Hostname configuration](https://www.keycloak.org/server/hostname)
+- [Reverse proxy configuration](https://www.keycloak.org/server/reverseproxy)
+- [Database configuration](https://www.keycloak.org/server/db)
+- [Keycloak container image on Quay.io](https://quay.io/repository/keycloak/keycloak)
+
+### Docker Compose and PostgreSQL
+
+- [Docker Compose documentation](https://docs.docker.com/compose/)
+- [Compose file reference](https://docs.docker.com/reference/compose-file/)
+- [PostgreSQL 17 documentation](https://www.postgresql.org/docs/17/)
 
 ## License
 
