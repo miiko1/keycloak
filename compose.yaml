@@ -37,6 +37,7 @@ services:
       KC_PROXY_HEADERS: xforwarded
       #KC_PROXY_PROTOCOL_ENABLED: true
       KC_HTTP_ENABLED: true
+      KC_HEALTH_ENABLED: true
       KC_HOSTNAME: https://auth.miikonet.net
       KC_PROXY: edge
       KC_HOSTNAME_STRICT: false
