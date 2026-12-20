@@ -37,7 +37,6 @@ services:
       KC_PROXY_HEADERS: xforwarded
       #KC_PROXY_PROTOCOL_ENABLED: true
       KC_HTTP_ENABLED: true
-      KC_HEALTH_ENABLED: true
       KC_HOSTNAME: https://auth.miikonet.net
       KC_PROXY: edge
       KC_HOSTNAME_STRICT: false
@@ -52,7 +51,7 @@ services:
     networks:
       - keycloak_to_postgres
     healthcheck:
-      test: ["CMD-SHELL", "exec 3<>/dev/tcp/127.0.0.1/8080 && printf 'GET /health HTTP/1.0\\r\\n\\r\\n' >&3 && head -1 <&3 | grep -q ' 200 '"]
+      test: ["CMD-SHELL", "exec 3<>/dev/tcp/127.0.0.1/8080 && printf 'GET /realms/master/.well-known/openid-configuration HTTP/1.0\\r\\n\\r\\n' >&3 && head -1 <&3 | grep -q ' 200 '"]
       interval: 30s
       timeout: 5s
       start_period: 90s
