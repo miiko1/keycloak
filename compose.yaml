@@ -43,7 +43,7 @@ services:
       KC_HOSTNAME_STRICT_HTTPS: false
       KC_HOSTNAME_ADMIN: https://keycloak.miikonet.net
       restart: unless-stopped
-      
+
     ports:
       - "16480:8080"
     depends_on:
